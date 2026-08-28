@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- The bait paths are listed here on purpose: a crawler that reads the sitemap
+     and then ignores robots.txt is exactly what the menagerie is for. -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>/index.html</loc><priority>1.0</priority></url>
+  <url><loc>/menagerie.html</loc><priority>0.8</priority></url>
+  <url><loc>/nectar</loc><priority>0.6</priority></url>
+  <url><loc>/agent-gateway</loc><priority>0.6</priority></url>
+  <url><loc>/api/tasks</loc><priority>0.6</priority></url>
+  <url><loc>/internal/staging</loc><priority>0.6</priority></url>
+</urlset>

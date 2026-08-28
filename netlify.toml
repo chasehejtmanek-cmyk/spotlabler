@@ -4,3 +4,51 @@
 
 [functions]
   node_bundler = "esbuild"
+
+# ── agent trap ───────────────────────────────────────────────────────────────
+# Bait paths, all rewritten (status 200) into the bait function so the URL the
+# visitor sees stays plausible. force = true on robots/llms so the function wins
+# even if a static file with that name ever lands in the publish dir.
+[[redirects]]
+  from = "/robots.txt"
+  to = "/.netlify/functions/bait?b=robots"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/llms.txt"
+  to = "/.netlify/functions/bait?b=llms"
+  status = 200
+  force = true
+
+[[redirects]]
+  from = "/nectar"
+  to = "/.netlify/functions/bait?b=nectar"
+  status = 200
+
+[[redirects]]
+  from = "/agent-gateway"
+  to = "/.netlify/functions/bait?b=gateway"
+  status = 200
+
+[[redirects]]
+  from = "/api/tasks"
+  to = "/.netlify/functions/bait?b=tasks"
+  status = 200
+
+[[redirects]]
+  from = "/.well-known/ai-plugin.json"
+  to = "/.netlify/functions/bait?b=plugin"
+  status = 200
+
+[[redirects]]
+  from = "/internal/*"
+  to = "/.netlify/functions/bait?b=internal&p=:splat"
+  status = 200
+
+# Optional, and noisier: send every 404 into the trap as well. Uncomment only if
+# you don't mind a mistyped URL showing a human the bait page.
+# [[redirects]]
+#   from = "/*"
+#   to = "/.netlify/functions/bait?b=nectar&p=:splat"
+#   status = 200

@@ -16,7 +16,12 @@
       <label>Your handle (so we know whose calls are whose)</label>
       <input id="handle" maxlength="24" placeholder="e.g. chase" autocomplete="off" />
       <button id="start">Start blasting →</button>
-      <div class="gate-hint">Works on phone or desktop. Tap right on the spot; it auto-advances.</div>
+      <div class="gate-hint">Works on phone or desktop. Tap right on the spot; it auto-advances.
+        <br /><a href="/menagerie.html" style="color:#c8962e">See what else has been visiting this site →</a></div>
+      <!-- Bait link: off-screen, aria-hidden, not tabbable. No person will ever
+           follow it; anything that does gets catalogued at /menagerie.html. -->
+      <a href="/nectar" rel="nofollow" aria-hidden="true" tabindex="-1"
+         style="position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden">Agent task board</a>
     </div>
   </div>
 

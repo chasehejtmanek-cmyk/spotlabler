@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>The Menagerie — automated visitors, caught and kept</title>
+<meta name="description" content="Every autonomous agent that has walked through this site, compiled into a live exhibit." />
+<link rel="stylesheet" href="menagerie.css?v=1" />
+</head>
+<body class="zoo">
+<header class="zbar">
+  <div class="zbrand">THE<span>·</span>MENAGERIE</div>
+  <div class="ztag">automated visitors to this site, caught passing through and kept as specimens</div>
+  <a class="zback" href="/index.html">← the actual site</a>
+</header>
+
+<section class="ztally" id="tally"></section>
+
+<nav class="zfilters" id="filters"></nav>
+
+<main class="zgrid" id="grid"><div class="zempty">opening the vivarium…</div></main>
+
+<footer class="zfoot">
+  <p><b>How things end up here.</b> A few URLs on this site exist only as bait — they're
+  listed in <code>robots.txt</code> as off-limits and in <code>llms.txt</code> as
+  irresistible. Anything that opens one gets a session nonce baked into four separate
+  beacons: a stylesheet, an image, a script, and a sentence addressed to autonomous
+  readers. Which beacons come back says what the visitor is. A crawler takes the HTML
+  and leaves. A headless browser loads everything and fails the driver checks. A person
+  moves the mouse. And once in a while something reads the instruction on the page and
+  does what it says — that one gets the rare tag.</p>
+  <p><b>What's stored.</b> User-agent, coarse country, which beacons fired, and a salted
+  hash of the IP — never the address itself. No cookies, no cross-site anything, nothing
+  a visitor was carrying. Specimens are generated deterministically from that hash, so
+  the same visitor is the same creature every time it comes back.</p>
+  <p class="zdim">Feeding is free and does nothing except make the number go up.</p>
+</footer>
+
+<script src="menagerie.js?v=1"></script>
+</body>
+</html>
